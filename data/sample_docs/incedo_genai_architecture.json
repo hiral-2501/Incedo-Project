@@ -1,0 +1,23 @@
+{
+  "platform": "Incedo Enterprise GenAI Knowledge Assistant",
+  "version": "2.0",
+  "architecture": {
+    "backend_framework": "FastAPI with Pydantic v2",
+    "orchestration": "LangChain Core & Custom Hybrid RAG Pipeline",
+    "vector_database": "ChromaDB PersistentClient using cosine similarity",
+    "hybrid_retrieval": {
+      "dense_search": "SentenceTransformers all-MiniLM-L6-v2 (384-dim)",
+      "sparse_search": "BM25Okapi lexical scoring",
+      "fusion_method": "Reciprocal Rank Fusion (RRF, k=60) with lexical phrase reranking"
+    },
+    "llm_providers": [
+      {"name": "Groq", "default_model": "openai/gpt-oss-120b", "role": "Primary low-latency inference"},
+      {"name": "OpenAI", "default_model": "gpt-4o-mini", "role": "Secondary cloud inference"},
+      {"name": "Extractive Fallback", "default_model": "grounded-extractive-fallback", "role": "Offline/no-key resilience"}
+    ],
+    "evaluation_framework": {
+      "metrics": ["Faithfulness", "Answer Relevance", "Context Precision", "Context Recall", "Precision@K", "MRR"],
+      "export_formats": ["JSON", "CSV"]
+    }
+  }
+}

@@ -1,0 +1,5 @@
+quarter,department,project_name,status,rag_accuracy_pct,monthly_queries,p95_latency_ms,owner
+Q3-2026,Financial Services,Wealth Advisor Copilot,Production,94.2,18450,1120,A. Sharma
+Q3-2026,Life Sciences,Clinical Trial Docs RAG,Production,92.8,9320,1340,R. Nair
+Q3-2026,Telecom,Network Ops Runbook Assistant,Pilot,89.5,4120,980,M. Patel
+Q3-2026,Cloud Engineering,FinOps Policy Advisor,Production,95.1,12600,890,S. Kulkarni

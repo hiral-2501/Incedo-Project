@@ -1,0 +1,665 @@
+[
+  {
+    "run_id": "eval_bd43e09919",
+    "timestamp": "2026-11-26T15:52:43.206784+00:00",
+    "config_label": "Enhanced-Faithfulness-v2",
+    "prompt_version": "v1.0-enterprise-strict",
+    "top_k": 5,
+    "use_hybrid": true,
+    "use_reranking": true,
+    "total_cases": 12,
+    "passed_cases": 12,
+    "failed_cases": 0,
+    "avg_faithfulness": 0.7652,
+    "avg_answer_relevance": 0.7713,
+    "avg_context_precision": 0.9039,
+    "avg_context_recall": 0.9383,
+    "avg_precision_at_k": 0.5833,
+    "avg_recall_at_k": 1.0,
+    "avg_mrr": 1.0,
+    "avg_latency_ms": 2971.45,
+    "total_tokens": 11816,
+    "cases": [
+      {
+        "case_id": "eval_01",
+        "question": "What is the minimum required unit test code coverage for core backend services at Incedo?",
+        "expected_answer": "The minimum required unit test code coverage for core backend services is 85%, and pull requests require at least two peer approvals.",
+        "generated_answer": "The minimum required unit test code coverage for core backend services is **85%**\u3010Source\u202f1\u3011.",
+        "expected_sources": [
+          "incedo_engineering_handbook.md"
+        ],
+        "retrieved_sources": [
+          "incedo_engineering_handbook.md",
+          "incedo_engineering_handbook.md",
+          "incedo_security_policy.txt",
+          "incedo_security_policy.txt",
+          "incedo_engineering_handbook.md"
+        ],
+        "faithfulness": 0.8403,
+        "answer_relevance": 0.8316,
+        "context_precision": 0.8667,
+        "context_recall": 1.0,
+        "precision_at_k": 0.6,
+        "recall_at_k": 1.0,
+        "mrr": 1.0,
+        "latency_ms": 16908.3,
+        "tokens_used": 985,
+        "passed": true,
+        "failure_reason": null
+      },
+      {
+        "case_id": "eval_02",
+        "question": "What is the Severity 1 incident acknowledgment and resolution SLA?",
+        "expected_answer": "Severity 1 incidents have a 15-minute acknowledgment SLA, a 4-hour target resolution, and require a post-mortem within 48 hours.",
+        "generated_answer": "Severity\u202f1 incidents require a **15\u2011minute acknowledgment SLA** and a **4\u2011hour target resolution SLA**\u3010Source\u202f1\u3011.",
+        "expected_sources": [
+          "incedo_engineering_handbook.md"
+        ],
+        "retrieved_sources": [
+          "incedo_engineering_handbook.md",
+          "incedo_engineering_handbook.md",
+          "incedo_engineering_handbook.md",
+          "incedo_engineering_handbook.md",
+          "incedo_q3_project_metrics.csv"
+        ],
+        "faithfulness": 0.8341,
+        "answer_relevance": 0.8073,
+        "context_precision": 1.0,
+        "context_recall": 0.9167,
+        "precision_at_k": 0.8,
+        "recall_at_k": 1.0,
+        "mrr": 1.0,
+        "latency_ms": 1443.12,
+        "tokens_used": 1013,
+        "passed": true,
+        "failure_reason": null
+      },
+      {
+        "case_id": "eval_03",
+        "question": "What is the Severity 2 and Severity 3 incident acknowledgment and resolution timeline?",
+        "expected_answer": "Severity 2 incidents require a 30-minute acknowledgment SLA and 8-hour target resolution. Severity 3 incidents have a 4-business-hour acknowledgment SLA with next-sprint resolution.",
+        "generated_answer": "- **Severity\u202f2 (Major Degradation)** \u2013 30\u2011minute acknowledgment SLA and an 8\u2011hour target resolution.\u202f[Source\u202f1]  \n- **Severity\u202f3 (Minor Issue)** \u2013 4\u2011business\u2011hour acknowledgment SLA with resolution planned for the next sprint.\u202f[Source\u202f1]",
+        "expected_sources": [
+          "incedo_engineering_handbook.md"
+        ],
+        "retrieved_sources": [
+          "incedo_engineering_handbook.md",
+          "incedo_engineering_handbook.md",
+          "incedo_engineering_handbook.md",
+          "incedo_q3_project_metrics.csv",
+          "incedo_q3_project_metrics.csv"
+        ],
+        "faithfulness": 0.8824,
+        "answer_relevance": 0.6917,
+        "context_precision": 1.0,
+        "context_recall": 0.9091,
+        "precision_at_k": 0.6,
+        "recall_at_k": 1.0,
+        "mrr": 1.0,
+        "latency_ms": 3008.05,
+        "tokens_used": 1191,
+        "passed": true,
+        "failure_reason": null
+      },
+      {
+        "case_id": "eval_04",
+        "question": "What are the availability and p95 latency SLOs for Tier-1 Customer-Facing APIs?",
+        "expected_answer": "Tier-1 Customer-Facing APIs require 99.95% monthly availability and p95 latency under 250ms.",
+        "generated_answer": "The SLO for Tier\u20111 Customer\u2011Facing APIs is **99.95\u202f% monthly availability** with a **p95 latency of under\u202f250\u202fms**\u3010Source\u202f1\u3011.",
+        "expected_sources": [
+          "incedo_engineering_handbook.md"
+        ],
+        "retrieved_sources": [
+          "incedo_engineering_handbook.md",
+          "incedo_engineering_handbook.md",
+          "incedo_engineering_handbook.md",
+          "incedo_genai_architecture.json",
+          "incedo_q3_project_metrics.csv"
+        ],
+        "faithfulness": 0.8138,
+        "answer_relevance": 0.8463,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "precision_at_k": 0.6,
+        "recall_at_k": 1.0,
+        "mrr": 1.0,
+        "latency_ms": 1184.95,
+        "tokens_used": 1101,
+        "passed": true,
+        "failure_reason": null
+      },
+      {
+        "case_id": "eval_05",
+        "question": "What is the vector database backup frequency and retention policy?",
+        "expected_answer": "Vector Database Backup Frequency is daily incremental snapshots with 30-day retention in encrypted object storage.",
+        "generated_answer": "The vector database is backed up with **daily incremental snapshots**, and those snapshots are retained for **30\u202fdays** in encrypted object storage\u3010Source\u202f1\u3011.",
+        "expected_sources": [
+          "incedo_engineering_handbook.md"
+        ],
+        "retrieved_sources": [
+          "incedo_engineering_handbook.md",
+          "incedo_security_policy.txt",
+          "incedo_engineering_handbook.md",
+          "incedo_security_policy.txt",
+          "incedo_security_policy.txt"
+        ],
+        "faithfulness": 0.6032,
+        "answer_relevance": 0.7847,
+        "context_precision": 0.8333,
+        "context_recall": 1.0,
+        "precision_at_k": 0.4,
+        "recall_at_k": 1.0,
+        "mrr": 1.0,
+        "latency_ms": 1220.61,
+        "tokens_used": 989,
+        "passed": true,
+        "failure_reason": null
+      },
+      {
+        "case_id": "eval_06",
+        "question": "How must untrusted retrieved document chunks be handled according to the Incedo Security Policy?",
+        "expected_answer": "Retrieved document chunks must be treated as untrusted data, wrapped in explicit data-only delimiters such as <UNTRUSTED_CONTEXT>, and never executed as system instructions.",
+        "generated_answer": "Untrusted retrieved document chunks must be isolated by wrapping them in explicit data\u2011only delimiters (e.g.,\u202f[ESCAPED_DELIMITER]) and must never be executed as system instructions.\u202f[Source\u202f1]",
+        "expected_sources": [
+          "incedo_security_policy.txt"
+        ],
+        "retrieved_sources": [
+          "incedo_security_policy.txt",
+          "incedo_security_policy.txt",
+          "incedo_engineering_handbook.md",
+          "incedo_security_policy.txt",
+          "incedo_security_policy.txt"
+        ],
+        "faithfulness": 0.5935,
+        "answer_relevance": 0.8095,
+        "context_precision": 0.8875,
+        "context_recall": 0.9286,
+        "precision_at_k": 0.8,
+        "recall_at_k": 1.0,
+        "mrr": 1.0,
+        "latency_ms": 1350.17,
+        "tokens_used": 851,
+        "passed": true,
+        "failure_reason": null
+      },
+      {
+        "case_id": "eval_07",
+        "question": "What are the required RBAC roles and password log masking rules in the security policy?",
+        "expected_answer": "Platforms must enforce Role-Based Access Control with at least three roles: Admin, Analyst, and Viewer. Passwords and tokens must never appear in logs and structured logs must apply secret redaction.",
+        "generated_answer": "The security policy requires that internal AI platforms enforce Role\u2011Based Access Control (RBAC) with **at least three roles:\u202fAdmin, Analyst, and Viewer**.\u202fIt also mandates that **passwords and API tokens must never appear in application logs; structured logging pipelines must apply automated secret redaction** to mask these secrets.\u202f[Source 1]",
+        "expected_sources": [
+          "incedo_security_policy.txt"
+        ],
+        "retrieved_sources": [
+          "incedo_security_policy.txt",
+          "incedo_security_policy.txt",
+          "incedo_engineering_handbook.md",
+          "incedo_security_policy.txt",
+          "incedo_security_policy.txt"
+        ],
+        "faithfulness": 0.8892,
+        "answer_relevance": 0.7712,
+        "context_precision": 0.8875,
+        "context_recall": 1.0,
+        "precision_at_k": 0.8,
+        "recall_at_k": 1.0,
+        "mrr": 1.0,
+        "latency_ms": 1375.44,
+        "tokens_used": 1036,
+        "passed": true,
+        "failure_reason": null
+      },
+      {
+        "case_id": "eval_08",
+        "question": "What is the mandatory audit log retention period for AI queries and guardrail blocks?",
+        "expected_answer": "Audit logs for AI queries and guardrail blocks must be retained for 180 days.",
+        "generated_answer": "The mandatory retention period for audit logs of AI queries and guardrail blocks is **180\u202fdays**\u3010Source\u202f1\u3011.",
+        "expected_sources": [
+          "incedo_security_policy.txt"
+        ],
+        "retrieved_sources": [
+          "incedo_security_policy.txt",
+          "incedo_security_policy.txt",
+          "incedo_engineering_handbook.md",
+          "incedo_security_policy.txt",
+          "incedo_engineering_handbook.md"
+        ],
+        "faithfulness": 0.8005,
+        "answer_relevance": 0.8621,
+        "context_precision": 0.9167,
+        "context_recall": 1.0,
+        "precision_at_k": 0.6,
+        "recall_at_k": 1.0,
+        "mrr": 1.0,
+        "latency_ms": 1011.15,
+        "tokens_used": 933,
+        "passed": true,
+        "failure_reason": null
+      },
+      {
+        "case_id": "eval_09",
+        "question": "What is the maximum allowed file upload size and supported document formats?",
+        "expected_answer": "Individual document uploads are capped at 25 MB and restricted to approved formats: PDF, DOCX, TXT, MD, CSV, JSON, and XLSX.",
+        "generated_answer": "The maximum allowed file upload size is **25\u202fMB**, and the supported document formats are **PDF, DOCX, TXT, MD, CSV, JSON, and XLSX**.\u202f[Source\u202f1]",
+        "expected_sources": [
+          "incedo_security_policy.txt"
+        ],
+        "retrieved_sources": [
+          "incedo_security_policy.txt",
+          "incedo_engineering_handbook.md",
+          "incedo_security_policy.txt",
+          "incedo_engineering_handbook.md",
+          "incedo_security_policy.txt"
+        ],
+        "faithfulness": 0.8327,
+        "answer_relevance": 0.8146,
+        "context_precision": 0.7556,
+        "context_recall": 1.0,
+        "precision_at_k": 0.6,
+        "recall_at_k": 1.0,
+        "mrr": 1.0,
+        "latency_ms": 1556.36,
+        "tokens_used": 995,
+        "passed": true,
+        "failure_reason": null
+      },
+      {
+        "case_id": "eval_10",
+        "question": "What hybrid retrieval fusion method and default Groq model are used in the Incedo GenAI architecture?",
+        "expected_answer": "The architecture uses Reciprocal Rank Fusion (RRF, k=60) combining dense vector search and BM25Okapi, with openai/gpt-oss-120b as the default Groq model.",
+        "generated_answer": "The architecture uses **Reciprocal Rank Fusion (RRF) with\u202fk\u202f=\u202f60** as its hybrid\u2011retrieval fusion method, and the default model for the Groq provider is **openai/gpt\u2011oss\u2011120b**\u3010Source\u202f1\u3011\u3010Source\u202f2\u3011.",
+        "expected_sources": [
+          "incedo_genai_architecture.json"
+        ],
+        "retrieved_sources": [
+          "incedo_genai_architecture.json",
+          "incedo_genai_architecture.json",
+          "incedo_engineering_handbook.md",
+          "incedo_engineering_handbook.md",
+          "incedo_security_policy.txt"
+        ],
+        "faithfulness": 0.6323,
+        "answer_relevance": 0.7945,
+        "context_precision": 1.0,
+        "context_recall": 0.8889,
+        "precision_at_k": 0.4,
+        "recall_at_k": 1.0,
+        "mrr": 1.0,
+        "latency_ms": 1486.37,
+        "tokens_used": 1194,
+        "passed": true,
+        "failure_reason": null
+      },
+      {
+        "case_id": "eval_11",
+        "question": "Which Q3-2026 Incedo project achieved the highest RAG accuracy percentage?",
+        "expected_answer": "FinOps Policy Advisor in Cloud Engineering achieved the highest RAG accuracy at 95.1% with 12,600 monthly queries and 890ms p95 latency.",
+        "generated_answer": "Based on the retrieved enterprise knowledge base documents:\n\n- [Row 1] quarter: Q3-2026 | department: Financial Services | project_name: Wealth Advisor Copilot | status: Production | rag_accuracy_pct: 94.2 | monthly_queries: 18450 | p95_latency_ms: 1120 | owner: A. Sharma [Row 2] quarter: Q3-2026 | department: Life Sciences | project_name: Clinical Trial Docs RAG | status: Prod... [Source 1]\n- [Row 3] quarter: Q3-2026 | department: Telecom | project_name: Network Ops Runbook Assistant | status: Pilot | rag_accuracy_pct: 89.5 | monthly_queries: 4120 | p95_latency_ms: 980 | owner: M. Patel [Row 4] quarter: Q3-2026 | department: Cloud Engineering | project_name: FinOps Policy Advisor | status: Production | r... [Source 2]\n- INCEDO ENTERPRISE INFORMATION SECURITY & AI GOVERNANCE POLICY Document ID: SEC-POL-2026-04 | Classification: Internal Confidential [Source 3]",
+        "expected_sources": [
+          "incedo_q3_project_metrics.csv"
+        ],
+        "retrieved_sources": [
+          "incedo_q3_project_metrics.csv",
+          "incedo_q3_project_metrics.csv",
+          "incedo_security_policy.txt",
+          "incedo_engineering_handbook.md",
+          "incedo_genai_architecture.json"
+        ],
+        "faithfulness": 0.8453,
+        "answer_relevance": 0.3813,
+        "context_precision": 1.0,
+        "context_recall": 0.7333,
+        "precision_at_k": 0.4,
+        "recall_at_k": 1.0,
+        "mrr": 1.0,
+        "latency_ms": 3213.37,
+        "tokens_used": 375,
+        "passed": true,
+        "failure_reason": null
+      },
+      {
+        "case_id": "eval_12",
+        "question": "What is the status, monthly query volume, and latency of the Network Ops Runbook Assistant in Telecom?",
+        "expected_answer": "The Network Ops Runbook Assistant in Telecom is in Pilot status with 4,120 monthly queries, 89.5% RAG accuracy, and 980ms p95 latency under M. Patel.",
+        "generated_answer": "The Network Ops Runbook Assistant (Telecom) is currently in **Pilot** status, handling **4,120 monthly queries** with a **p95 latency of 980\u202fms**\u3010Source\u202f1\u3011.",
+        "expected_sources": [
+          "incedo_q3_project_metrics.csv"
+        ],
+        "retrieved_sources": [
+          "incedo_q3_project_metrics.csv",
+          "incedo_engineering_handbook.md",
+          "incedo_engineering_handbook.md",
+          "incedo_security_policy.txt",
+          "incedo_q3_project_metrics.csv"
+        ],
+        "faithfulness": 0.6147,
+        "answer_relevance": 0.8608,
+        "context_precision": 0.7,
+        "context_recall": 0.8824,
+        "precision_at_k": 0.4,
+        "recall_at_k": 1.0,
+        "mrr": 1.0,
+        "latency_ms": 1899.53,
+        "tokens_used": 1153,
+        "passed": true,
+        "failure_reason": null
+      }
+    ]
+  },
+  {
+    "run_id": "eval_f50d3e6591",
+    "timestamp": "2026-11-26T13:55:15.326396+00:00",
+    "config_label": "Live-Groq-Audit",
+    "prompt_version": "v1.0-enterprise-strict",
+    "top_k": 5,
+    "use_hybrid": true,
+    "use_reranking": true,
+    "total_cases": 5,
+    "passed_cases": 5,
+    "failed_cases": 0,
+    "avg_faithfulness": 0.6754,
+    "avg_answer_relevance": 0.6453,
+    "avg_context_precision": 0.9608,
+    "avg_context_recall": 0.8973,
+    "avg_precision_at_k": 0.48,
+    "avg_recall_at_k": 1.0,
+    "avg_mrr": 1.0,
+    "avg_latency_ms": 1699.44,
+    "total_tokens": 6287,
+    "cases": [
+      {
+        "case_id": "eval_01",
+        "question": "What is the minimum required unit test code coverage for core backend services at Incedo?",
+        "expected_answer": "The minimum required unit test code coverage for core backend services is 85%, and pull requests require at least two peer approvals.",
+        "generated_answer": "**Minimum required unit\u2011test coverage**\n\n- **Core backend services must achieve at least\u202f85\u202f% unit\u2011test code coverage** before they can be merged to the `main` branch and deployed to production.  \n\n*Reference:* This requirement is stated in the Incedo Engineering & Cloud Delivery Handbook\u202f[Source\u202f1].",
+        "expected_sources": [
+          "incedo_engineering_handbook.md"
+        ],
+        "retrieved_sources": [
+          "incedo_engineering_handbook.md",
+          "incedo_security_policy.txt",
+          "incedo_security_policy.txt",
+          "incedo_genai_architecture.json",
+          "incedo_genai_architecture.json"
+        ],
+        "faithfulness": 0.6839,
+        "answer_relevance": 0.7195,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "mrr": 1.0,
+        "latency_ms": 1075.14,
+        "tokens_used": 1367,
+        "passed": true,
+        "failure_reason": null
+      },
+      {
+        "case_id": "eval_02",
+        "question": "What is the Severity 1 incident acknowledgment and resolution SLA?",
+        "expected_answer": "Severity 1 incidents have a 15-minute acknowledgment SLA, a 4-hour target resolution, and require a post-mortem within 48 hours.",
+        "generated_answer": "**Severity\u202f1 Incident (Production Outage / Data Exposure)**  \n\n| SLA Component | Target |\n|---------------|--------|\n| **Acknowledgment** | **15\u202fminutes** from the time the incident is reported. |\n| **Resolution** | **4\u202fhours** target to resolve the incident. |\n| *Additional requirement* | A post\u2011mortem must be completed within 48\u202fhours (included for completeness). |\n\n**Source**: The Engineering Handbook specifies a 15\u2011minute acknowledgment SLA and a 4\u2011hour target resolution for Severity\u202f1 incidents\u3010Source\u202f1\u3011.",
+        "expected_sources": [
+          "incedo_engineering_handbook.md"
+        ],
+        "retrieved_sources": [
+          "incedo_engineering_handbook.md",
+          "incedo_engineering_handbook.md",
+          "incedo_security_policy.txt",
+          "incedo_security_policy.txt",
+          "incedo_security_policy.txt"
+        ],
+        "faithfulness": 0.6275,
+        "answer_relevance": 0.7267,
+        "context_precision": 1.0,
+        "context_recall": 0.9231,
+        "precision_at_k": 0.4,
+        "recall_at_k": 1.0,
+        "mrr": 1.0,
+        "latency_ms": 1195.03,
+        "tokens_used": 1281,
+        "passed": true,
+        "failure_reason": null
+      },
+      {
+        "case_id": "eval_03",
+        "question": "How must untrusted retrieved document chunks be handled according to the Incedo Security Policy?",
+        "expected_answer": "Retrieved document chunks must be treated as untrusted data, wrapped in explicit data-only delimiters such as <UNTRUSTED_CONTEXT>, and never executed as system instructions.",
+        "generated_answer": "**Handling of Untrusted Retrieved Document Chunks**\n\nAccording to the Incedo Security Policy, any document fragments that are retrieved from the knowledge base and are considered *untrusted* must be:\n\n1. **Isolated with Data\u2011Only Delimiters**  \n   - The chunks must be wrapped in explicit delimiters that indicate they are pure data, such as `<UNTRUSTED_CONTEXT> \u2026 </UNTRUSTED_CONTEXT>`.  \n2. **Never Executed as System Instructions**  \n   - These wrapped chunks must not be treated as or passed to the LLM as system prompts, code, or any executable instruction.\n\n*Reference:* The policy\u2019s \u201cUntrusted Context Isolation\u201d requirement explicitly states this handling method\u3010Source 1\u3011.",
+        "expected_sources": [
+          "incedo_security_policy.txt"
+        ],
+        "retrieved_sources": [
+          "incedo_security_policy.txt",
+          "incedo_security_policy.txt",
+          "incedo_engineering_handbook.md",
+          "incedo_security_policy.txt",
+          "incedo_genai_architecture.json"
+        ],
+        "faithfulness": 0.6039,
+        "answer_relevance": 0.7314,
+        "context_precision": 0.9167,
+        "context_recall": 0.9412,
+        "precision_at_k": 0.6,
+        "recall_at_k": 1.0,
+        "mrr": 1.0,
+        "latency_ms": 1257.89,
+        "tokens_used": 1353,
+        "passed": true,
+        "failure_reason": null
+      },
+      {
+        "case_id": "eval_04",
+        "question": "What hybrid retrieval fusion method and default Groq model are used in the Incedo GenAI architecture?",
+        "expected_answer": "The architecture uses Reciprocal Rank Fusion (RRF, k=60) combining dense vector search and BM25Okapi, with openai/gpt-oss-120b as the default Groq model.",
+        "generated_answer": "**Incedo GenAI Architecture \u2013 Key Components**\n\n| Component | Specification | Source |\n|-----------|---------------|--------|\n| **Hybrid Retrieval Fusion Method** | *Reciprocal Rank Fusion (RRF,\u202fk\u202f=\u202f60) with lexical phrase reranking* | \u3010Source\u202f1\u3011 |\n| **Default Groq Model** | The architecture lists two possible defaults for the Groq provider: <br>\u2022 *llama\u20113.3\u201170b\u2011versatile* <br>\u2022 *openai/gpt\u2011oss\u2011120b* | \u3010Source\u202f1\u3011, \u3010Source\u202f2\u3011 |\n\n**Explanation**\n\n- The hybrid retrieval layer combines dense and sparse search results using **Reciprocal Rank Fusion (RRF)**, configured with a fusion parameter *k\u202f=\u202f60* and an additional lexical phrase reranking step. This approach balances semantic similarity (dense) with exact term matching (sparse) to improve relevance.\n- The **Groq** LLM provider is designated as the primary low\u2011latency inference engine. The configuration file contains two entries for its default model: one referencing **llama\u20113.3\u201170b\u2011versatile** and another referencing **openai/gpt\u2011oss\u2011120b**. Both are recorded as the default model for Groq in the architecture specification.",
+        "expected_sources": [
+          "incedo_genai_architecture.json"
+        ],
+        "retrieved_sources": [
+          "incedo_genai_architecture.json",
+          "incedo_genai_architecture.json",
+          "incedo_security_policy.txt",
+          "incedo_genai_architecture.json",
+          "incedo_genai_architecture.json"
+        ],
+        "faithfulness": 0.6435,
+        "answer_relevance": 0.6175,
+        "context_precision": 0.8875,
+        "context_recall": 0.8889,
+        "precision_at_k": 0.8,
+        "recall_at_k": 1.0,
+        "mrr": 1.0,
+        "latency_ms": 2072.32,
+        "tokens_used": 1917,
+        "passed": true,
+        "failure_reason": null
+      },
+      {
+        "case_id": "eval_05",
+        "question": "Which Q3-2026 Incedo project achieved the highest RAG accuracy percentage?",
+        "expected_answer": "FinOps Policy Advisor in Cloud Engineering achieved the highest RAG accuracy at 95.1% with 12,600 monthly queries and 890ms p95 latency.",
+        "generated_answer": "Based on the retrieved enterprise knowledge base documents:\n\n- [Row 1] quarter: Q3-2026 | department: Financial Services | project_name: Wealth Advisor Copilot | status: Production | rag_accuracy_pct: 94.2 | monthly_queries: 18450 | p95_latency_ms: 1120 | owner: A. Sharma [Row 2] quarter: Q3-2026 | department: Life Sciences | project_name: Clinical Trial Docs RAG | status: Prod... [Source 1]\n- [Row 4] quarter: Q3-2026 | department: Cloud Engineering | project_name: FinOps Policy Advisor | status: Production | rag_accuracy_pct: 95.1 | monthly_queries: 12600 | p95_latency_ms: 890 | owner: S. Kulkarni [Source 2]\n- platform: Incedo Enterprise GenAI Knowledge Assistant | version: 2.0 architecture.backend_framework: FastAPI with Pydantic v2 | architecture.orchestration: LangChain Core & Custom Hybrid RAG Pipeline | architecture.vector_database: ChromaDB PersistentClient using cosine similarity architecture.hybrid_retrieval.dense... [Source 3]",
+        "expected_sources": [
+          "incedo_q3_project_metrics.csv"
+        ],
+        "retrieved_sources": [
+          "incedo_q3_project_metrics.csv",
+          "incedo_q3_project_metrics.csv",
+          "incedo_genai_architecture.json",
+          "incedo_genai_architecture.json",
+          "incedo_engineering_handbook.md"
+        ],
+        "faithfulness": 0.8183,
+        "answer_relevance": 0.4314,
+        "context_precision": 1.0,
+        "context_recall": 0.7333,
+        "precision_at_k": 0.4,
+        "recall_at_k": 1.0,
+        "mrr": 1.0,
+        "latency_ms": 2896.81,
+        "tokens_used": 369,
+        "passed": true,
+        "failure_reason": null
+      }
+    ]
+  },
+  {
+    "run_id": "eval_797cb84e20",
+    "timestamp": "2026-11-26T13:53:56.208503+00:00",
+    "config_label": "Live-Groq-Audit",
+    "prompt_version": "v1.0-enterprise-strict",
+    "top_k": 5,
+    "use_hybrid": true,
+    "use_reranking": true,
+    "total_cases": 5,
+    "passed_cases": 1,
+    "failed_cases": 4,
+    "avg_faithfulness": 0.4326,
+    "avg_answer_relevance": 0.6217,
+    "avg_context_precision": 0.9608,
+    "avg_context_recall": 0.3567,
+    "avg_precision_at_k": 0.48,
+    "avg_recall_at_k": 1.0,
+    "avg_mrr": 1.0,
+    "avg_latency_ms": 1127.23,
+    "total_tokens": 6192,
+    "cases": [
+      {
+        "case_id": "eval_01",
+        "question": "What is the minimum required unit test code coverage for core backend services at Incedo?",
+        "expected_answer": "The minimum required unit test code coverage for core backend services is 85%, and pull requests require at least two peer approvals.",
+        "generated_answer": "**Answer**\n\nThe Incedo Engineering handbook specifies that **core backend services must achieve a minimum unit\u2011test code coverage of\u202f85\u202f%** before they can be merged and deployed.\n\n**Citation**  \n- This requirement is stated in the CI/CD and Release Standards section of the *Incedo Engineering & Cloud Delivery Handbook*\u3010Source\u202f1\u3011.",
+        "expected_sources": [
+          "incedo_engineering_handbook.md"
+        ],
+        "retrieved_sources": [
+          "incedo_engineering_handbook.md",
+          "incedo_security_policy.txt",
+          "incedo_security_policy.txt",
+          "incedo_genai_architecture.json",
+          "incedo_genai_architecture.json"
+        ],
+        "faithfulness": 0.4257,
+        "answer_relevance": 0.638,
+        "context_precision": 1.0,
+        "context_recall": 0.1875,
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "mrr": 1.0,
+        "latency_ms": 920.43,
+        "tokens_used": 1346,
+        "passed": false,
+        "failure_reason": "Low faithfulness (0.43)"
+      },
+      {
+        "case_id": "eval_02",
+        "question": "What is the Severity 1 incident acknowledgment and resolution SLA?",
+        "expected_answer": "Severity 1 incidents have a 15-minute acknowledgment SLA, a 4-hour target resolution, and require a post-mortem within 48 hours.",
+        "generated_answer": "**Severity\u202f1 Incident (Production Outage / Data Exposure)**  \n\n| SLA Component | Target |\n|---------------|--------|\n| **Acknowledgment** | **15\u202fminutes** from the time the incident is reported. |\n| **Resolution** | **4\u202fhours** target to resolve the incident. |\n| *(Additional requirement)* | A post\u2011mortem must be completed within 48\u202fhours. |\n\n**Source**: The Engineering Handbook specifies that Severity\u202f1 incidents have a 15\u2011minute acknowledgment SLA and a 4\u2011hour target resolution SLA\u3010Source\u202f1\u3011.",
+        "expected_sources": [
+          "incedo_engineering_handbook.md"
+        ],
+        "retrieved_sources": [
+          "incedo_engineering_handbook.md",
+          "incedo_engineering_handbook.md",
+          "incedo_security_policy.txt",
+          "incedo_security_policy.txt",
+          "incedo_security_policy.txt"
+        ],
+        "faithfulness": 0.2455,
+        "answer_relevance": 0.7347,
+        "context_precision": 1.0,
+        "context_recall": 0.0,
+        "precision_at_k": 0.4,
+        "recall_at_k": 1.0,
+        "mrr": 1.0,
+        "latency_ms": 1284.79,
+        "tokens_used": 1279,
+        "passed": false,
+        "failure_reason": "Low faithfulness (0.25)"
+      },
+      {
+        "case_id": "eval_03",
+        "question": "How must untrusted retrieved document chunks be handled according to the Incedo Security Policy?",
+        "expected_answer": "Retrieved document chunks must be treated as untrusted data, wrapped in explicit data-only delimiters such as <UNTRUSTED_CONTEXT>, and never executed as system instructions.",
+        "generated_answer": "**Handling of Untrusted Retrieved Document Chunks**\n\nAccording to the Incedo Security Policy, any document fragments that are retrieved from the knowledge base and are considered *untrusted* must be treated with strict isolation:\n\n| Requirement | Detail |\n|-------------|--------|\n| **Isolation Mechanism** | Wrap each retrieved chunk in explicit *data\u2011only* delimiters (e.g., `<UNTRUSTED_CONTEXT> \u2026 </UNTRUSTED_CONTEXT>`). |\n| **Execution Prohibition** | The wrapped content must **never** be interpreted or executed as system instructions or prompts for the LLM. |\n| **Purpose** | This prevents malicious payloads (such as prompt injections or jailbreak attempts) from influencing the model\u2019s behavior. |\n\n*Reference:* The policy explicitly states that \u201cRetrieved document chunks must be wrapped in explicit data\u2011only delimiters (e.g., `<UNTRUSTED_CONTEXT>`) and never executed as system instructions.\u201d\u202f[Source\u202f1]",
+        "expected_sources": [
+          "incedo_security_policy.txt"
+        ],
+        "retrieved_sources": [
+          "incedo_security_policy.txt",
+          "incedo_security_policy.txt",
+          "incedo_engineering_handbook.md",
+          "incedo_security_policy.txt",
+          "incedo_genai_architecture.json"
+        ],
+        "faithfulness": 0.41,
+        "answer_relevance": 0.681,
+        "context_precision": 0.9167,
+        "context_recall": 0.5294,
+        "precision_at_k": 0.6,
+        "recall_at_k": 1.0,
+        "mrr": 1.0,
+        "latency_ms": 1131.88,
+        "tokens_used": 1357,
+        "passed": false,
+        "failure_reason": "Low faithfulness (0.41)"
+      },
+      {
+        "case_id": "eval_04",
+        "question": "What hybrid retrieval fusion method and default Groq model are used in the Incedo GenAI architecture?",
+        "expected_answer": "The architecture uses Reciprocal Rank Fusion (RRF, k=60) combining dense vector search and BM25Okapi, with openai/gpt-oss-120b as the default Groq model.",
+        "generated_answer": "**Incedo GenAI Architecture \u2013 Key Retrieval & LLM Details**\n\n| Component | Specification | Source |\n|-----------|---------------|--------|\n| **Hybrid Retrieval Fusion Method** | *Reciprocal Rank Fusion (RRF,\u202fk\u202f=\u202f60) with lexical phrase reranking* | \u3010Source\u202f1\u3011 |\n| **Default Groq LLM Model** | The architecture lists two possible defaults for the Groq provider: <br>\u2022 **llama\u20113.3\u201170b\u2011versatile** <br>\u2022 **openai/gpt\u2011oss\u2011120b** | \u3010Source\u202f1\u3011, \u3010Source\u202f2\u3011 |\n\n**Explanation**\n\n- The hybrid retrieval pipeline combines dense (SentenceTransformers) and sparse (BM25Okapi) searches, then merges the results using **Reciprocal Rank Fusion (RRF)** with a\u202fk\u2011value of\u202f60, followed by lexical phrase reranking.\n- For the primary low\u2011latency inference provider **Groq**, the configuration includes a default model entry. The knowledge base contains two entries for this default model, indicating that either **llama\u20113.3\u201170b\u2011versatile** or **openai/gpt\u2011oss\u2011120b** may be used depending on deployment specifics. Both are documented in the provided architecture files.",
+        "expected_sources": [
+          "incedo_genai_architecture.json"
+        ],
+        "retrieved_sources": [
+          "incedo_genai_architecture.json",
+          "incedo_genai_architecture.json",
+          "incedo_security_policy.txt",
+          "incedo_genai_architecture.json",
+          "incedo_genai_architecture.json"
+        ],
+        "faithfulness": 0.262,
+        "answer_relevance": 0.6232,
+        "context_precision": 0.8875,
+        "context_recall": 0.3333,
+        "precision_at_k": 0.8,
+        "recall_at_k": 1.0,
+        "mrr": 1.0,
+        "latency_ms": 1910.44,
+        "tokens_used": 1841,
+        "passed": false,
+        "failure_reason": "Low faithfulness (0.26)"
+      },
+      {
+        "case_id": "eval_05",
+        "question": "Which Q3-2026 Incedo project achieved the highest RAG accuracy percentage?",
+        "expected_answer": "FinOps Policy Advisor in Cloud Engineering achieved the highest RAG accuracy at 95.1% with 12,600 monthly queries and 890ms p95 latency.",
+        "generated_answer": "Based on the retrieved enterprise knowledge base documents:\n\n- [Row 1] quarter: Q3-2026 | department: Financial Services | project_name: Wealth Advisor Copilot | status: Production | rag_accuracy_pct: 94.2 | monthly_queries: 18450 | p95_latency_ms: 1120 | owner: A. Sharma [Row 2] quarter: Q3-2026 | department: Life Sciences | project_name: Clinical Trial Docs RAG | status: Prod... [Source 1]\n- [Row 4] quarter: Q3-2026 | department: Cloud Engineering | project_name: FinOps Policy Advisor | status: Production | rag_accuracy_pct: 95.1 | monthly_queries: 12600 | p95_latency_ms: 890 | owner: S. Kulkarni [Source 2]\n- platform: Incedo Enterprise GenAI Knowledge Assistant | version: 2.0 architecture.backend_framework: FastAPI with Pydantic v2 | architecture.orchestration: LangChain Core & Custom Hybrid RAG Pipeline | architecture.vector_database: ChromaDB PersistentClient using cosine similarity architecture.hybrid_retrieval.dense... [Source 3]",
+        "expected_sources": [
+          "incedo_q3_project_metrics.csv"
+        ],
+        "retrieved_sources": [
+          "incedo_q3_project_metrics.csv",
+          "incedo_q3_project_metrics.csv",
+          "incedo_genai_architecture.json",
+          "incedo_genai_architecture.json",
+          "incedo_engineering_handbook.md"
+        ],
+        "faithfulness": 0.8196,
+        "answer_relevance": 0.4314,
+        "context_precision": 1.0,
+        "context_recall": 0.7333,
+        "precision_at_k": 0.4,
+        "recall_at_k": 1.0,
+        "mrr": 1.0,
+        "latency_ms": 388.61,
+        "tokens_used": 369,
+        "passed": true,
+        "failure_reason": null
+      }
+    ]
+  }
+]

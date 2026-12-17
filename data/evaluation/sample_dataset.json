@@ -1,0 +1,86 @@
+[
+  {
+    "id": "eval_01",
+    "question": "What is the minimum required unit test code coverage for core backend services at Incedo?",
+    "expected_answer": "The minimum required unit test code coverage for core backend services is 85%, and pull requests require at least two peer approvals.",
+    "expected_sources": ["incedo_engineering_handbook.md"],
+    "target_collection": "engineering"
+  },
+  {
+    "id": "eval_02",
+    "question": "What is the Severity 1 incident acknowledgment and resolution SLA?",
+    "expected_answer": "Severity 1 incidents have a 15-minute acknowledgment SLA, a 4-hour target resolution, and require a post-mortem within 48 hours.",
+    "expected_sources": ["incedo_engineering_handbook.md"],
+    "target_collection": "engineering"
+  },
+  {
+    "id": "eval_03",
+    "question": "What is the Severity 2 and Severity 3 incident acknowledgment and resolution timeline?",
+    "expected_answer": "Severity 2 incidents require a 30-minute acknowledgment SLA and 8-hour target resolution. Severity 3 incidents have a 4-business-hour acknowledgment SLA with next-sprint resolution.",
+    "expected_sources": ["incedo_engineering_handbook.md"],
+    "target_collection": "engineering"
+  },
+  {
+    "id": "eval_04",
+    "question": "What are the availability and p95 latency SLOs for Tier-1 Customer-Facing APIs?",
+    "expected_answer": "Tier-1 Customer-Facing APIs require 99.95% monthly availability and p95 latency under 250ms.",
+    "expected_sources": ["incedo_engineering_handbook.md"],
+    "target_collection": "engineering"
+  },
+  {
+    "id": "eval_05",
+    "question": "What is the vector database backup frequency and retention policy?",
+    "expected_answer": "Vector Database Backup Frequency is daily incremental snapshots with 30-day retention in encrypted object storage.",
+    "expected_sources": ["incedo_engineering_handbook.md"],
+    "target_collection": "engineering"
+  },
+  {
+    "id": "eval_06",
+    "question": "How must untrusted retrieved document chunks be handled according to the Incedo Security Policy?",
+    "expected_answer": "Retrieved document chunks must be treated as untrusted data, wrapped in explicit data-only delimiters such as <UNTRUSTED_CONTEXT>, and never executed as system instructions.",
+    "expected_sources": ["incedo_security_policy.txt"],
+    "target_collection": "security"
+  },
+  {
+    "id": "eval_07",
+    "question": "What are the required RBAC roles and password log masking rules in the security policy?",
+    "expected_answer": "Platforms must enforce Role-Based Access Control with at least three roles: Admin, Analyst, and Viewer. Passwords and tokens must never appear in logs and structured logs must apply secret redaction.",
+    "expected_sources": ["incedo_security_policy.txt"],
+    "target_collection": "security"
+  },
+  {
+    "id": "eval_08",
+    "question": "What is the mandatory audit log retention period for AI queries and guardrail blocks?",
+    "expected_answer": "Audit logs for AI queries and guardrail blocks must be retained for 180 days.",
+    "expected_sources": ["incedo_security_policy.txt"],
+    "target_collection": "security"
+  },
+  {
+    "id": "eval_09",
+    "question": "What is the maximum allowed file upload size and supported document formats?",
+    "expected_answer": "Individual document uploads are capped at 25 MB and restricted to approved formats: PDF, DOCX, TXT, MD, CSV, JSON, and XLSX.",
+    "expected_sources": ["incedo_security_policy.txt"],
+    "target_collection": "security"
+  },
+  {
+    "id": "eval_10",
+    "question": "What hybrid retrieval fusion method and default Groq model are used in the Incedo GenAI architecture?",
+    "expected_answer": "The architecture uses Reciprocal Rank Fusion (RRF, k=60) combining dense vector search and BM25Okapi, with openai/gpt-oss-120b as the default Groq model.",
+    "expected_sources": ["incedo_genai_architecture.json"],
+    "target_collection": "general"
+  },
+  {
+    "id": "eval_11",
+    "question": "Which Q3-2026 Incedo project achieved the highest RAG accuracy percentage?",
+    "expected_answer": "FinOps Policy Advisor in Cloud Engineering achieved the highest RAG accuracy at 95.1% with 12,600 monthly queries and 890ms p95 latency.",
+    "expected_sources": ["incedo_q3_project_metrics.csv"],
+    "target_collection": "general"
+  },
+  {
+    "id": "eval_12",
+    "question": "What is the status, monthly query volume, and latency of the Network Ops Runbook Assistant in Telecom?",
+    "expected_answer": "The Network Ops Runbook Assistant in Telecom is in Pilot status with 4,120 monthly queries, 89.5% RAG accuracy, and 980ms p95 latency under M. Patel.",
+    "expected_sources": ["incedo_q3_project_metrics.csv"],
+    "target_collection": "general"
+  }
+]

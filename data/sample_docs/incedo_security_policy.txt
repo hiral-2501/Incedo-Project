@@ -1,0 +1,17 @@
+INCEDO ENTERPRISE INFORMATION SECURITY & AI GOVERNANCE POLICY
+Document ID: SEC-POL-2026-04 | Classification: Internal Confidential
+
+1. ACCESS CONTROL AND AUTHENTICATION
+- All internal AI platforms must enforce Role-Based Access Control (RBAC) with at least three roles: Admin, Analyst, and Viewer.
+- API keys, database credentials, and JWT signing secrets must be stored exclusively in environment variables or a managed secrets vault. Hardcoding credentials in source code or logs is strictly prohibited.
+- Passwords and API tokens must never appear in application logs; structured logging pipelines must apply automated secret redaction.
+
+2. GENERATIVE AI SECURITY GUARDRAILS
+- Prompt Injection Defense: User inputs must be screened for instruction override attempts, jailbreaks, and system prompt extraction before reaching the LLM.
+- Untrusted Context Isolation: Retrieved document chunks must be wrapped in explicit data-only delimiters (e.g., <UNTRUSTED_CONTEXT>) and never executed as system instructions.
+- Grounding Requirement: If the retrieved knowledge base lacks sufficient evidence, the assistant must refuse to speculate and state that supporting information is unavailable.
+- Maximum File Upload Size: Individual document uploads to the knowledge repository are capped at 25 MB and restricted to approved formats (PDF, DOCX, TXT, MD, CSV, JSON, XLSX).
+
+3. DATA RETENTION AND COMPLIANCE
+- Audit logs for AI queries and guardrail blocks must be retained for 180 days.
+- Personally Identifiable Information (PII) such as employee email addresses must be masked in telemetry logs.
